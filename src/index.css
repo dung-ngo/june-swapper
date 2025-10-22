@@ -1,0 +1,8 @@
+@import "./styles/_variables.css";
+@import "tailwindcss";
+
+html,
+body {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}

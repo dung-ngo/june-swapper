@@ -1,0 +1,26 @@
+@reference "tailwindcss";
+.form-container {
+  background-color: #1f2937;
+}
+
+.form-container.form-group label {
+  color: var(--secondary-text-color);
+}
+
+.form-container.form-group input {
+  background-color: var(--secondary-bg-color);
+  @apply text-right;
+  @apply pr-[1rem];
+  @apply rounded-sm;
+  @apply text-white;
+}
+
+.form-container.form-group .info p {
+  color: var(--secondary-text-color);
+}
+
+.p-dropdown-items-wrapper {
+  background-color: var(--secondary-bg-color);
+  @apply text-white;
+  /* padding-left: 1rem; */
+}
